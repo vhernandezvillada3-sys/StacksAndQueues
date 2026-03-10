@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../StacksAndQueues.Backend/StacksAndQueues.Backend.csproj" Id="e77f36fe-f41e-474b-9159-c578b42d6587" />
+  <Project Path="../StacksAndQueues.Frontend/StacksAndQueues.Frontend.csproj" Id="8bf2df37-c3e1-436c-883f-0a9d33e43e45" />
+</Solution>
